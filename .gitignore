@@ -1,0 +1,11 @@
+# Node
+node_modules/
+.nuxt/
+dist/
+.env
+.DS_Store
+*.log
+
+# Dependency locks (可选)
+yarn.lock
+package-lock.json
